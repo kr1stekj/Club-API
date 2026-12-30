@@ -54,7 +54,7 @@ pulsea_fastapi_project/
 │   ├── test_memberships.py
 │   └── test_visits.py
 │
-├── .env.example
+├── .env
 ├── .gitignore
 ├── requirements.txt
 └── README.md
