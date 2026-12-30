@@ -1,4 +1,4 @@
-# Pulsea API
+# Club API
 
 REST API для управления фитнес-клубом. Проект разработан на **FastAPI** с использованием **SQLAlchemy** и **SQLite**.
 
