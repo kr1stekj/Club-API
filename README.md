@@ -95,7 +95,6 @@ pulsea_fastapi_project/
 
 ```bash
 git clone <URL_РЕПОЗИТОРИЯ>
-cd pulsea_fastapi_project
 ```
 
 ### 2. Создание виртуального окружения
