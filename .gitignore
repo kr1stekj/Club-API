@@ -1,0 +1,40 @@
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Переменные окружения
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Тестирование
+.pytest_cache/
+.coverage
+htmlcov/
+
+# SQLite — локальная база данных
+*.db
+*.sqlite
+*.sqlite3
+
+# Логи
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Временные файлы
+*.tmp
+*.bak
